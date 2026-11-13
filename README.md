@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has moved to [inkdropapp/plugins](https://github.com/inkdropapp/plugins): [`packages/math`](https://github.com/inkdropapp/plugins/tree/main/packages/math), [`libs/math`](https://github.com/inkdropapp/plugins/tree/main/libs/math). It is archived and read-only; please open issues and pull requests there.
+
 # Math for Inkdrop
 
 Write equations in LaTeX and have them typeset with [KaTeX](https://katex.org/).
